@@ -1,0 +1,37 @@
+# Dependency directories
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Production build output
+client/dist/
+
+# Local databases and WAL files
+server/data/*.db
+server/data/*.db-journal
+server/data/*.db-wal
+data/
+
+# User uploads and generated PDFs
+uploads/
+server/uploads/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+server/.env
+client/.env
+
+# IDE / Editor configuration files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS metadata
+.DS_Store
+Thumbs.db
